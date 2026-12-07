@@ -1,7 +1,7 @@
 # GitHub for Developers
 
-- Class Date: THIS-DATE
-- Facilitator: @TEACHER-HANDLE
+- Class Date: Dec 10-11 2026
+- Facilitator: @@GerardoRamosCOl
 
 ## Class Resources
 
